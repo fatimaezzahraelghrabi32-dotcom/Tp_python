@@ -1,1 +1,0 @@
-print("bienvenue a l'enta laayoune")
