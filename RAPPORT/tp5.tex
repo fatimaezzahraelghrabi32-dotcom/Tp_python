@@ -1,0 +1,390 @@
+\chapter{TP5 : Les structures des données}
+\section{Présentation du TP5}
+\subsection{Exercice 1 - Gestion des températures}
+Un dispositif biomédical enregistre la température corporelle d'un patient pendant six heures.
+Les températures enregistrées sont : temperatures = [36.8, 37.1, 37.5, 38.2, 37.9, 37.4].
+\begin{itemize}
+\item[1-] Afficher la liste des températures.
+\item[2-] Afficher la première et la dernière température.
+\item[3-] Afficher la température enregistrée à la troisième heure.
+\item[4-] Ajouter une nouvelle température : 37.2.
+\item[5-] Modifier la deuxième température par 37.0.
+\item[6-] Supprimer la température 38.2.
+\item[7-] Afficher le nombre de températures enregistrées.
+\item[8-] Calculer la température moyenne.
+\item[9-] Afficher la température maximale et minimale.
+\item[10-] Afficher les températures supérieures à 37.5 °C.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.1.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.1.png}
+    \caption{Résultat de l'exécution de l'exercice 1}
+    \label{fig:tp5_ex1_output}
+\end{figure}
+
+
+\subsection{Exercice 2 - Gestion des mesures cardiaques}
+Un appareil de surveillance enregistre les fréquences cardiaques suivantes (en battements par minute) :
+frequences = [72, 75, 80, 78, 85, 90, 76, 82].
+\begin{itemize}
+\item[1-] Afficher toutes les fréquences.
+\item[2-] Ajouter une nouvelle mesure.
+\item[3-] Trier les fréquences par ordre croissant.
+\item[4-] Trier les fréquences par ordre décroissant.
+\item[5-] Compter le nombre de mesures égales à 80.
+\item[6-] Rechercher si la fréquence 90 existe dans la liste.
+\item[7-] Créer une nouvelle liste contenant uniquement les fréquences supérieures à 80.
+\item[8-] Calculer la moyenne des fréquences.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.2.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.2.png}
+    \caption{Résultat de l'exécution de l'exercice 2}
+    \label{fig:tp5_ex2_output}
+\end{figure}
+
+\subsection{Exercice 3 - Gestion des équipements biomédicaux}
+Un laboratoire possède les équipements suivants :
+equip = ["ECG", "IRM", "Scanner", "Échographe", "Moniteur multiparamétrique"].
+\begin{itemize}
+\item[1-] Afficher tous les équipements.
+\item[2-] Ajouter un équipement : "Défibrillateur".
+\item[3-] Supprimer "Scanner".
+\item[4-] Vérifier si "ECG" existe dans la liste.
+\item[5-] Afficher les équipements dont le nom contient plus de 8 caractères.
+\item[6-] Afficher le nombre total d'équipements.
+\item[7-] Copier la liste dans une nouvelle variable.
+\item[8-] Afficher les deux listes.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.3.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.3.png}
+    \caption{Résultat de l'exécution de l'exercice 3}
+    \label{fig:tp5_ex3_output}
+\end{figure}
+
+\subsection{Exercice 4 - Analyse de plusieurs mesures}
+On dispose de deux listes contenant les mesures de deux patients :
+patient\_A = [36.8, 37.2, 37.0, 36.9] et patient\_B = [37.1, 38.0, 37.5, 37.3].
+\begin{itemize}
+\item[1-] Fusionner les deux listes.
+\item[2-] Calculer la moyenne des mesures des deux patients.
+\item[3-] Trouver la valeur maximale.
+\item[4-] Trouver la valeur minimale.
+\item[5-] Afficher les mesures supérieures à 37.5.
+\item[6-] Créer une nouvelle liste contenant les mesures des deux patients triés par ordre croissant.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.4.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.4.png}
+    \caption{Résultat de l'exécution de l'exercice 4}
+    \label{fig:tp5_ex4_output}
+\end{figure}
+
+% ================= TP 2 : TUPLES =================
+\newpage
+\section{TP 2: Les tuples (Tuples)}
+
+\subsection{Exercice 1 - Informations d'un patient}
+Un système biomédical stocke les informations de base d'un patient dans un tuple :
+patient = ("P001", "Ahmed", 25, 1.75, 70.5).
+Les informations représentent respectivement : identifiant, nom, âge, taille et poids.
+\begin{itemize}
+\item[1-] Afficher le tuple complet.
+\item[2-] Afficher l'identifiant du patient.
+\item[3-] Afficher le nom du patient.
+\item[4-] Afficher son âge.
+\item[5-] Afficher sa taille et son poids.
+\item[6-] Afficher le nombre d'éléments du tuple.
+\item[7-] Vérifier si le nom "Ahmed" existe dans le tuple.
+\item[8-] Essayer de modifier l'âge du patient. Que constatez-vous ?
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.1.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.20.png}
+    \caption{Résultat de l'exécution de l'exercice 5}
+    \label{fig:tp5_ex5_output}
+\end{figure}
+
+\subsection{Exercice 2 - Décomposition des données}
+Un appareil ECG retourne les informations suivantes :
+resultat = ("ECG001", "Patient A", 78, "Normal").
+\begin{itemize}
+\item[1-] Décomposer le tuple dans quatre variables.
+\item[2-] Afficher chaque variable séparément.
+\item[3-] Échanger les valeurs de deux variables en utilisant une affectation multiple.
+\item[4-] Créer un nouveau tuple contenant l'identifiant, la fréquence et le résultat.
+\item[5-] Concaténer ce nouveau tuple avec un autre tuple contenant la date de mesure.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.6.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.6.png}
+    \caption{Résultat de l'exécution de l'exercice 6}
+    \label{fig:tp5_ex6_output}
+\end{figure}
+
+\subsection{Exercice 3 - Comparaison des mesures}
+Deux appareils mesurent la fréquence cardiaque d'un patient :
+appareil\_1 = (72, 75, 78, 80) 
+et appareil\_2 = (74, 76, 79, 82).
+\begin{itemize}
+\item[1-] Comparer les deux tuples.
+\item[2-] Créer un troisième tuple contenant toutes les mesures.
+\item[3-] Afficher les mesures de l'appareil 1 et de l'appareil 2 séparément.
+\item[4-] Calculer la moyenne des mesures de chaque appareil.
+\item[5-] Déterminer quel appareil possède la moyenne la plus élevée.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.7.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.7.png}
+    \caption{Résultat de l'exécution de l'exercice 7}
+    \label{fig:tp5_ex7_output}
+\end{figure}
+
+
+% ================= TP 3 : SETS =================
+\newpage
+\section{TP 3: Les ensembles (Sets)}
+
+\subsection{Exercice 1 - Patients suivis par deux services}
+Deux services hospitaliers suivent des patients :
+service\_A = {"P001", "P002", "P003", "P004", "P005"} et service\_B = {"P003", "P004", "P006", "P007"}.
+\begin{itemize}
+\item[1-] Afficher les patients du service A.
+\item[2-] Afficher les patients du service B.
+\item[3-] Identifier les patients suivis par les deux services.
+\item[4-] Identifier les patients suivis uniquement par le service A.
+\item[5-] Identifier les patients suivis uniquement par le service B.
+\item[6-] Identifier tous les patients suivis par au moins un des deux services.
+\item[7-] Calculer le nombre total de patients distincts.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.8.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.8.png}
+    \caption{Résultat de l'exécution de l'exercice 8}
+    \label{fig:tp5_ex8_output}
+\end{figure}
+
+
+\subsection{Exercice 2 - Détection des identifiants en double}
+Un système enregistre les identifiants des équipements utilisés dans un laboratoire :
+ID = ["EQ001", "EQ002", "EQ003", "EQ002", "EQ004", "EQ001", "EQ005", "EQ003"].
+\begin{itemize}
+\item[1-] Convertir la liste en ensemble.
+\item[2-] Afficher les identifiants uniques.
+\item[3-] Déterminer le nombre d'identifiants uniques.
+\item[4-] Comparer le nombre d'éléments de la liste avec celui de l'ensemble.
+\item[5-] Identifier les identifiants apparaissant plusieurs fois.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.9.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.9.png}
+    \caption{Résultat de l'exécution de l'exercice 9}
+    \label{fig:tp5_ex9_output}
+\end{figure}
+
+
+\subsection{Exercice 3 - Comparaison des compétences techniques}
+Deux groupes d'étudiants maîtrisent certaines technologies :
+groupe\_A = {"Python", "C", "SQL", "Git"} et groupe\_B = {"Python", "Java", "SQL", "Linux"}.
+\begin{itemize}
+\item[1-] Afficher les compétences communes.
+\item[2-] Afficher les compétences propres au groupe A.
+\item[3-] Afficher les compétences propres au groupe B.
+\item[4-] Afficher toutes les compétences disponibles.
+\item[5-] Vérifier si le groupe A possède toutes les compétences du groupe B.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.10.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.10.png}
+    \caption{Résultat de l'exécution de l'exercice 10}
+    \label{fig:tp5_ex10_output}
+\end{figure}
+
+
+% ================= TP 4 : DICTIONNAIRES =================
+\newpage
+\section{TP 4: Les dictionnaires (Dictionaries)}
+
+\subsection{Exercice 1 - Fiche d'un patient}
+Créer un dictionnaire représentant un patient avec les informations suivantes :
+Identifiant : P001, Nom : Ahmed, Âge : 25, Taille : 1.75 m, Poids : 70.5 kg, Groupe sanguin : O+.
+Exemple de départ : \\patient = {"id": "P001", "nom": "Ahmed", "age": 25, "taille": 1.75, "poids": 70.5, "groupe\_sanguin": "O+"}.
+\begin{itemize}
+\item[1-] Afficher le dictionnaire complet.
+\item[2-] Afficher le nom du patient.
+\item[3-] Afficher son âge.
+\item[4-] Afficher son groupe sanguin.
+\item[5-] Modifier son poids à 72.0.
+\item[6-] Ajouter une clé "sexe" avec la valeur "M".
+\item[7-] Supprimer la clé "taille".
+\item[8-] Afficher toutes les clés.
+\item[9-] Afficher toutes les valeurs.
+\item[10-] Parcourir le dictionnaire avec une boucle for.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.11.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.11.png}
+    \caption{Résultat de l'exécution de l'exercice 11}
+    \label{fig:tp5_ex11_output}
+\end{figure}
+
+\subsection{Exercice 2 - Gestion des équipements biomédicaux}
+Créer un dictionnaire contenant les équipements suivants et leur état :
+equipements = {"ECG001": "Fonctionnel", "IRM001": "En maintenance", "SCN001": "Fonctionnel", "ECH001": "Hors service"}.
+\begin{itemize}
+\item[1-] Afficher tous les équipements.
+\item[2-] Afficher l'état de l'équipement "IRM001".
+\item[3-] Ajouter un nouvel équipement "DEF001" avec l'état "Fonctionnel".
+\item[4-] Modifier l'état de "ECH001" en "En maintenance".
+\item[5-] Supprimer l'équipement "SCN001".
+\item[6-] Afficher uniquement les équipements fonctionnels.
+\item[7-] Compter le nombre total d'équipements.
+\item[8-] Compter le nombre d'équipements fonctionnels.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.12.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.12.png}
+    \caption{Résultat de l'exécution de l'exercice 12}
+    \label{fig:tp5_ex12_output}
+\end{figure}
+
+
+
+\subsection{Exercice 3 - Suivi des constantes vitales}
+Un système de surveillance enregistre les constantes vitales d'un patient :
+constantes = {"temperature": 37.2, "frequence\_cardiaque": 78, "frequence\_respiratoire": 16, "saturation\_oxygene": 98}.
+\begin{itemize}
+\item[1-] Afficher toutes les constantes.
+\item[2-] Afficher la température.
+\item[3-] Modifier la fréquence cardiaque à 82.
+\item[4-] Ajouter une nouvelle constante : "pression\_arterielle".
+\item[5-] Afficher toutes les clés et leurs valeurs.
+\item[6-] Calculer la moyenne des valeurs numériques du dictionnaire.
+\item[7-] Créer une liste contenant uniquement les noms des constantes.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.13.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.13.png}
+    \caption{Résultat de l'exécution de l'exercice 13}
+    \label{fig:tp5_ex13_output}
+\end{figure}
+
+\subsection{Exercice 4 - Gestion de plusieurs patients}
+Créer un dictionnaire contenant les informations de trois patients. Chaque patient est représenté par un dictionnaire.
+patients = {"P001": {"nom": "Ahmed", "age": 25, "temperature": 37.1}, "P002": {"nom": "Sara", "age": 30, "temperature": 36.8}, "P003": {"nom": "Youssef", "age": 40, "temperature": 37.5}}.
+\begin{itemize}
+\item[1-] Afficher les informations de tous les patients.
+\item[2-] Afficher le nom du patient "P002".
+\item[3-] Afficher la température du patient "P003".
+\item[4-] Ajouter un quatrième patient.
+\item[5-] Modifier l'âge du patient "P001".
+\item[6-] Calculer la température moyenne des patients.
+\item[7-] Afficher les patients dont la température enregistrée est supérieure à 37.0.
+\item[8-] Afficher le nombre total de patients.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{tp5.14.png}
+\end{figure}
+
+\textbf{Résultat d'exécution :}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{tp5.S.14.png}
+    \caption{Résultat de l'exécution de l'exercice 14}
+    \label{fig:tp5_ex14_output}
+\end{figure}
+% =====================================
+% CONCLUSION
+% =====================================
+\section{Conclusion}
+
+Cette dernière partie nous a permis \\
+de valider l'importance du prétraitement \\
+textuel avant toute exploitation \\
+automatisée des données.
+
+Nous savons nettoyer, découper, \\
+remplacer et analyser des textes \\
+biomédicaux avec précision.\\
+
+\end{document}
